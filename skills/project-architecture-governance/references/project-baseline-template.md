@@ -24,8 +24,11 @@
 
 ## 3. Normative documentation
 
-| Document | Scope | Authority / status | Last checked |
+> Canonical location: the repository-root `docs/` directory. Record paths relative to the repository root. Existing authoritative documents outside `docs/` should remain listed until their migration is explicitly authorized and completed.
+
+| Document path | Scope | Authority / status | Last checked |
 |---|---|---|---|
+| `docs/` index | | | |
 | | | | |
 
 ## 4. Active decisions
